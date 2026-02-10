@@ -1,0 +1,41 @@
+/* Wrap whole page */
+.capture-wrap {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;   /* center horizontally */
+  align-items: center;       /* center vertically */
+  background: #f6f8fb;
+  position: relative;
+}
+
+/* Logout button positioned at top-right */
+.logout-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+}
+
+/* Camera form box */
+.capture-box {
+  background: white;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+/* Label styling */
+.capture-box label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #374151;
+}
+
+/* File input */
+.capture-box input[type="file"] {
+  margin-top: 10px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  background: #fff;
+}

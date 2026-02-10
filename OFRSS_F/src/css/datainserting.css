@@ -1,0 +1,82 @@
+/* Wrap whole page */
+.emp-wrap {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f6f8fb;
+  position: relative;
+}
+
+/* Logout button top-right */
+.emp-logout {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+}
+
+/* Card */
+.emp-card {
+  width: 360px;
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+/* Headline */
+.emp-card h2 {
+  margin: 0;
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #0f172a;
+  text-align: center;
+}
+
+/* Form rows */
+.emp-row {
+  margin-bottom: 14px;
+}
+
+.emp-row label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.emp-input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  outline: none;
+  background: #fff;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.emp-input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 6px rgba(37, 99, 235, 0.3);
+}
+
+/* Submit button */
+.emp-btn {
+  width: 100%;
+  padding: 11px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.05s ease;
+}
+
+.emp-btn:hover {
+  background: #1e4ed8;
+  transform: translateY(-1px);
+}
